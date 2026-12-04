@@ -1,0 +1,20 @@
+{
+  "name": "fsspec_xrootd",
+  "package": "fsspec_xrootd",
+  "version": "1.0.0",
+  "title": "مكتبة fsspec_xrootd — مكتبة fsspec_xrootd للغة APL للغة APL",
+  "description": "مكتبة fsspec_xrootd للغة APL. كلمات عربية للغة APL تلف حزمة fsspec_xrootd.",
+  "entry": "fsspec_xrootd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fsspec_xrootd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fsspec_xrootd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fsspec_xrootd"
+}
